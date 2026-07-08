@@ -10,14 +10,20 @@ result = 0
 if operation == "+":
     result = num1 + num2
 
-if operation == "-":
+elif operation == "-":
     result = num1 - num2
 
-if operation == "*":
+elif operation == "*":
     result = num1 * num2
 
-if operation == "/":
-    result = num1 / num2
+elif operation == "/":
+    if num2 == 0:
+        print("Cannot divide by zero!")
+    else:
+        result = num1 / num2
+
+else:   
+    print("Invalid Operation")
 
 
 print("Result:", result)
